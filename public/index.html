@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Promptioo Deals and Offers: coupons and brand discounts</title>
+<meta name="description" content="Coupons, discounts and offers from online stores, updated through the day.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head><body>
+<header><a class="logo" href="./">Promptioo Deals</a>
+<button id="savedBtn" aria-pressed="false">Saved (<span id="savedN">0</span>)</button>
+<button id="setBtn">Settings</button></header>
+<main>
+<section class="hero"><h1>Good brands, smaller bills.</h1>
+<p id="meta">Loading deals…</p>
+<input id="q" type="search" placeholder="Search a brand, store or product" aria-label="Search deals"></section>
+<div class="filters">
+<select id="store" aria-label="Store"><option value="">All stores</option></select>
+<select id="cat" aria-label="Category"><option value="">All categories</option></select>
+<select id="off" aria-label="Minimum discount"><option value="0">Any discount</option><option value="30">30% or more</option><option value="50">50% or more</option><option value="70">70% or more</option></select>
+<select id="kind" aria-label="Type"><option value="">Coupons and deals</option><option value="code">Coupon codes</option><option value="deal">No code needed</option></select>
+<select id="sort" aria-label="Sort"><option value="off">Biggest discount</option><option value="new">Newest</option><option value="end">Ending soon</option></select>
+<label><input type="checkbox" id="premium"> Premium brands</label>
+<button id="clear">Clear filters</button>
+</div>
+<p class="note">We may earn a commission when you buy through our links. Confirm the final price at the store.</p>
+<div id="list"></div>
+<button id="more" hidden>Show more deals</button>
+</main>
+<footer><a href="./">Home</a> <a href="about.html">About and privacy</a> <a href="https://promptioo.com">Promptioo prompts</a></footer>
+<dialog id="settings"><form method="dialog"><h2>Settings</h2>
+<label>Theme <select id="theme"><option value="">Match device</option><option value="light">Light</option><option value="dark">Dark</option></select></label>
+<label>Layout <select id="layout"><option value="">Grid</option><option value="rows">List</option></select></label>
+<button type="button" id="wipe">Delete saved deals</button>
+<button>Done</button></form></dialog>
+<p id="toast" role="status"></p>
+<script src="app.js"></script>
+</body></html>
